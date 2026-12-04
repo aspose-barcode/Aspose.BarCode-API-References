@@ -3,6 +3,9 @@ title: Aspose.BarCode 제품군
 additionalTitle: Aspose API 참조
 description: Aspose.BarCode API를 사용하면 프로그래머가 바코드 스캐닝, 바코드 읽기 및 qr 스캐닝 기능을 제어하고 조작할 수 있습니다. 백엔드에서 바코드 작업을 위한 클래스 그룹과 바코드를 처리하기 위한 GUI 기반 컨트롤을 제공합니다. 무료 평가판을 사용할 수 있습니다.
 type: docs
+layout: family
+family: barcode
+family_translated: [net]
 weight: 10
 url: /ko/
 ---

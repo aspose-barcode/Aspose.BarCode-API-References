@@ -3,6 +3,9 @@ title: Aspose.BarCode Ürün Ailesi
 additionalTitle: Aspose API Referansları
 description: Aspose.BarCode API'leri, programcıların barkod tarama, barkod okuma ve qr tarama işlevlerini kontrol etmelerine ve yönetmelerine olanak tanır. Barkodları işlemek için GUI tabanlı kontrollerin yanı sıra arka uçta barkodlarla çalışmak için bir grup sınıf sağlar. Ücretsiz değerlendirme sürümü mevcuttur.
 type: docs
+layout: family
+family: barcode
+family_translated: [net]
 weight: 10
 url: /tr/
 ---

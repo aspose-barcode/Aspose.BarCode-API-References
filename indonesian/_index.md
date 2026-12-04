@@ -3,6 +3,9 @@ title: Keluarga Produk Aspose.BarCode
 additionalTitle: Menganggap Referensi API
 description: API Aspose.BarCode memungkinkan pemrogram untuk mengontrol dan memanipulasi fungsi pemindaian kode batang, pembacaan kode batang, dan pemindaian qr . Ini menyediakan sekelompok kelas untuk bekerja dengan kode batang di backend, serta kontrol berbasis GUI untuk memproses kode batang. Tersedia versi evaluasi gratis.
 type: docs
+layout: family
+family: barcode
+family_translated: [net]
 weight: 10
 url: /id/
 ---
