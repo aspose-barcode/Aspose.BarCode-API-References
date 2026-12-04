@@ -3,6 +3,9 @@ title: Famiglia di prodotti Aspose.BarCode
 additionalTitle: Aspose i riferimenti dell'API
 description: Le API Aspose.BarCode consentono ai programmatori di controllare e manipolare la scansione dei codici a barre, la lettura dei codici a barre e le funzionalità di scansione qr. Fornisce un gruppo di classi per lavorare con i codici a barre sul back-end, nonché controlli basati su GUI per elaborare i codici a barre. È disponibile la versione di valutazione gratuita.
 type: docs
+layout: family
+family: barcode
+family_translated: [net, python-net]
 weight: 10
 url: /it/
 ---

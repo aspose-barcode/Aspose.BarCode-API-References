@@ -3,6 +3,9 @@ title: Aspose.BarCode 产品系列
 additionalTitle: Aspose API 参考
 description: Aspose.BarCode API 允许程序员控制和操作条码扫描、条码读取和二维码扫描功能。 它提供了一组在后端处理条形码的类，以及用于处理条形码的基于 GUI 的控件。 提供免费评估版。
 type: docs
+layout: family
+family: barcode
+family_translated: [net, python-net]
 weight: 10
 url: /zh/
 ---

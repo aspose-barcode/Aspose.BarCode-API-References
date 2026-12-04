@@ -3,6 +3,9 @@ title: Aspose.BarCode Οικογένεια προϊόντων
 additionalTitle: Aspose API References
 description: Τα API Aspose.BarCode επιτρέπουν στους προγραμματιστές να ελέγχουν και να χειρίζονται λειτουργίες σάρωσης γραμμωτού κώδικα, ανάγνωσης γραμμικού κώδικα και σάρωσης qr . Παρέχει μια ομάδα κλάσεων για εργασία με γραμμωτούς κώδικες στο backend, καθώς και στοιχεία ελέγχου που βασίζονται σε GUI για την επεξεργασία γραμμωτών κωδίκων. Διατίθεται δωρεάν έκδοση αξιολόγησης.
 type: docs
+layout: family
+family: barcode
+family_translated: [net, python-net]
 weight: 10
 url: /el/
 ---

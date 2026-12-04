@@ -3,6 +3,9 @@ title: Aspose.BarCode produktfamilj
 additionalTitle: Aspose API-referenser
 description: Aspose.BarCode API:er tillåter programmerare att kontrollera och manipulera streckkodsskanning, streckkodsläsning och qr-skanningsfunktioner. Det ger en grupp klasser att arbeta med streckkoder på backend, samt GUI-baserade kontroller för att bearbeta streckkoder. Gratis utvärderingsversion finns tillgänglig.
 type: docs
+layout: family
+family: barcode
+family_translated: [net, nodejs, python-net]
 weight: 10
 url: /sv/
 ---

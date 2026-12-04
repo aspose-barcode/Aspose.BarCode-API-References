@@ -3,6 +3,9 @@ title: عائلة منتجات Aspose.BarCode
 additionalTitle: مراجع Aspose API
 description: تسمح واجهات برمجة تطبيقات Aspose.BarCode للمبرمجين بالتحكم في مسح الباركود وقراءة الباركود ووظائف مسح qr ومعالجتها. يوفر مجموعة من الفئات للعمل مع الرموز الشريطية على الواجهة الخلفية ، بالإضافة إلى عناصر التحكم المستندة إلى واجهة المستخدم الرسومية لمعالجة الرموز الشريطية. نسخة مجانية التقييم هو متاح.
 type: docs
+layout: family
+family: barcode
+family_translated: [net, python-net]
 weight: 10
 url: /ar/
 ---

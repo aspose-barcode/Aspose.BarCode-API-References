@@ -3,6 +3,9 @@ title: Aspose.BarCode- productfamilie
 additionalTitle: Aspose API-referenties
 description: Met Aspose.BarCode API's kunnen programmeurs functionaliteiten voor het scannen van streepjescodes, het lezen van streepjescodes en qr - scannen controleren en manipuleren. Het biedt een groep klassen om met streepjescodes op de backend te werken, evenals GUI-gebaseerde besturingselementen om streepjescodes te verwerken. Er is een gratis evaluatieversie beschikbaar.
 type: docs
+layout: family
+family: barcode
+family_translated: [net, python-net]
 weight: 10
 url: /nl/
 ---
