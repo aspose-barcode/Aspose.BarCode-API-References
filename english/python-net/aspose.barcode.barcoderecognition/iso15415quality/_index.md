@@ -24,6 +24,7 @@ The Iso15415Quality type exposes the following members:
 |unused_error_correction|Gets the unused error correction grade based on the remaining error correction capacity.|
 |print_growth_x|Gets the horizontal print growth quality grade.|
 |print_growth_y|Gets the vertical print growth quality grade.|
+|decode_failure_reason|Gets the reason why the reference decode algorithm failed to decode the barcode.|
 
 ### See Also
 

@@ -21,7 +21,8 @@ The Mailmark2DCodetext type exposes the following members:
 |upu_country_id|Identifies the UPU Country ID.Max length: 4 characters.|
 |information_type_id|Identifies the Royal Mail Mailmark barcode payload for each product type.|
 |version_id|Identifies the  barcode version as relevant to each Information Type ID.|
-|klass|Identifies the class of the item.|
+|mail_class|Identifies the class of the item.|
+|klass|Class of the mail.|
 |supply_chain_id|Identifies the unique group of customers involved in the mailing.<br/>            Max value: 9999999.|
 |item_id|Identifies the unique item within the Supply Chain ID.<br/>            Every Mailmark barcode is required to carry an ID<br/>            so it can be uniquely identified for at least 90 days.<br/>            Max value: 99999999.|
 |destination_post_code_and_dps|Contains the Postcode of the Delivery Address with DPS<br/>            If inland the Postcode/DP contains the following number of characters.<br/>            Area (1 or 2 characters) District(1 or 2 characters)<br/>            Sector(1 character) Unit(2 characters) DPS (2 characters).<br/>            The Postcode and DPS must comply with a valid PAF® format.|
