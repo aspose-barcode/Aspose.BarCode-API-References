@@ -24,8 +24,10 @@ public class Metered
 
 | Name | Description |
 | --- | --- |
+| [GetAccessToken](../../aspose.barcode/metered/getaccesstoken/)() | Returns the validated customer token for explicitly copying or saving it. |
 | [GetProductName](../../aspose.barcode/metered/getproductname/)() | Gets name of licensed product |
-| [SetMeteredKey](../../aspose.barcode/metered/setmeteredkey/)(string, string) | Sets metered public and private key. If you purchase metered license, when start application, this API should be called, normally, this is enough. However, if always fail to upload consumption data and exceed 24 hours, the license will be set to evaluation status, to avoid such case, you should regularly check the license status, if it is evaluation status, call this API again. |
+| [SetMeteredKey](../../aspose.barcode/metered/setmeteredkey/#setmeteredkey)(string, string) | Sets metered public and private key. If you purchase metered license, when start application, this API should be called, normally, this is enough. However, if always fail to upload consumption data and exceed 24 hours, the license will be set to evaluation status, to avoid such case, you should regularly check the license status, if it is evaluation status, call this API again. |
+| [SetMeteredKey](../../aspose.barcode/metered/setmeteredkey/#setmeteredkey_1)(string, string, string) | Tries online first, using the supplied token only during a service outage. |
 | static [GetConsumptionCredit](../../aspose.barcode/metered/getconsumptioncredit/)() | Gets consumption credit |
 | static [GetConsumptionQuantity](../../aspose.barcode/metered/getconsumptionquantity/)() | Gets consumption file size |
 | static [IsMeteredLicensed](../../aspose.barcode/metered/ismeteredlicensed/)() | Check whether metered is licensed |

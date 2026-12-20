@@ -1,17 +1,17 @@
 ---
 title: Iso15415Quality.SymbolContrast
 second_title: Aspose.BarCode for .NET API Reference
-description: Iso15415Quality field. Gets the symbol contrast grade based on the difference between maximum and minimum reflectance
+description: Iso15415Quality property. Gets the symbol contrast grade based on the difference between maximum and minimum reflectance
 type: docs
-weight: 100
+weight: 110
 url: /net/aspose.barcode.barcoderecognition/iso15415quality/symbolcontrast/
 ---
-## Iso15415Quality.SymbolContrast field
+## Iso15415Quality.SymbolContrast property
 
 Gets the symbol contrast grade based on the difference between maximum and minimum reflectance.
 
 ```csharp
-public double SymbolContrast;
+public double SymbolContrast { get; }
 ```
 
 ### Property Value

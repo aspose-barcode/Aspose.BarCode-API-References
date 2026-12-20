@@ -1,17 +1,17 @@
 ---
 title: Iso15415Quality.PrintGrowthX
 second_title: Aspose.BarCode for .NET API Reference
-description: Iso15415Quality field. Gets the horizontal print growth quality grade
+description: Iso15415Quality property. Gets the horizontal print growth quality grade
 type: docs
-weight: 80
+weight: 90
 url: /net/aspose.barcode.barcoderecognition/iso15415quality/printgrowthx/
 ---
-## Iso15415Quality.PrintGrowthX field
+## Iso15415Quality.PrintGrowthX property
 
 Gets the horizontal print growth quality grade.
 
 ```csharp
-public double PrintGrowthX;
+public double PrintGrowthX { get; }
 ```
 
 ### Property Value

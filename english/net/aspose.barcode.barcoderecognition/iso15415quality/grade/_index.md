@@ -1,17 +1,17 @@
 ---
 title: Iso15415Quality.Grade
 second_title: Aspose.BarCode for .NET API Reference
-description: Iso15415Quality field. Gets the overall barcode quality grade according to ISO/IEC 15415
+description: Iso15415Quality property. Gets the overall barcode quality grade according to ISO/IEC 15415
 type: docs
-weight: 50
+weight: 60
 url: /net/aspose.barcode.barcoderecognition/iso15415quality/grade/
 ---
-## Iso15415Quality.Grade field
+## Iso15415Quality.Grade property
 
 Gets the overall barcode quality grade according to ISO/IEC 15415.
 
 ```csharp
-public double Grade;
+public double Grade { get; }
 ```
 
 ### Property Value

@@ -3,7 +3,7 @@ title: Mailmark2DCodetext.CustomerContentEncodeMode
 second_title: Aspose.BarCode for .NET API Reference
 description: Mailmark2DCodetext property. Encode mode of Datamatrix barcode. Default value EncodeMode.C40
 type: docs
-weight: 40
+weight: 30
 url: /net/aspose.barcode.complexbarcode/mailmark2dcodetext/customercontentencodemode/
 ---
 ## Mailmark2DCodetext.CustomerContentEncodeMode property

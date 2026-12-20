@@ -1,17 +1,17 @@
 ---
 title: Iso15415Quality.DetailedGrades
 second_title: Aspose.BarCode for .NET API Reference
-description: Iso15415Quality field. Gets additional quality grades including symbologyspecific checks
+description: Iso15415Quality property. Gets additional quality grades including symbologyspecific checks
 type: docs
-weight: 30
+weight: 40
 url: /net/aspose.barcode.barcoderecognition/iso15415quality/detailedgrades/
 ---
-## Iso15415Quality.DetailedGrades field
+## Iso15415Quality.DetailedGrades property
 
 Gets additional quality grades, including symbology-specific checks.
 
 ```csharp
-public readonly Dictionary<string, double> DetailedGrades;
+public Dictionary<string, double> DetailedGrades { get; }
 ```
 
 ### Property Value

@@ -3,7 +3,7 @@ title: Mailmark2DCodetext.CustomerContent
 second_title: Aspose.BarCode for .NET API Reference
 description: Mailmark2DCodetext property. Optional space for use by customer
 type: docs
-weight: 30
+weight: 20
 url: /net/aspose.barcode.complexbarcode/mailmark2dcodetext/customercontent/
 ---
 ## Mailmark2DCodetext.CustomerContent property

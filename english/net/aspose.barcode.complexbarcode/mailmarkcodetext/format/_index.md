@@ -3,7 +3,7 @@ title: MailmarkCodetext.Format
 second_title: Aspose.BarCode for .NET API Reference
 description: MailmarkCodetext property. 0  Null or Test 1  Letter 2  Large Letter
 type: docs
-weight: 40
+weight: 30
 url: /net/aspose.barcode.complexbarcode/mailmarkcodetext/format/
 ---
 ## MailmarkCodetext.Format property

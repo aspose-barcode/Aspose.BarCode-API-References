@@ -3,7 +3,7 @@ title: Metered.IsMeteredLicensed
 second_title: Aspose.BarCode for .NET API Reference
 description: Metered method. Check whether metered is licensed
 type: docs
-weight: 60
+weight: 70
 url: /net/aspose.barcode/metered/ismeteredlicensed/
 ---
 ## Metered.IsMeteredLicensed method

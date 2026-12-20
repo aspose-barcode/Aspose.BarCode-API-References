@@ -24,13 +24,13 @@ public sealed class Mailmark2DCodetext : IComplexCodetext
 
 | Name | Description |
 | --- | --- |
-| [Class](../../aspose.barcode.complexbarcode/mailmark2dcodetext/class/) { get; set; } | Identifies the class of the item. |
 | [CustomerContent](../../aspose.barcode.complexbarcode/mailmark2dcodetext/customercontent/) { get; set; } | Optional space for use by customer. |
 | [CustomerContentEncodeMode](../../aspose.barcode.complexbarcode/mailmark2dcodetext/customercontentencodemode/) { get; set; } | Encode mode of Datamatrix barcode. Default value: EncodeMode.C40. |
 | [DataMatrixType](../../aspose.barcode.complexbarcode/mailmark2dcodetext/datamatrixtype/) { get; set; } | 2D Mailmark Type defines size of Data Matrix barcode. |
 | [DestinationPostCodeAndDPS](../../aspose.barcode.complexbarcode/mailmark2dcodetext/destinationpostcodeanddps/) { get; set; } | Contains the Postcode of the Delivery Address with DPS If inland the Postcode/DP contains the following number of characters. Area (1 or 2 characters) District(1 or 2 characters) Sector(1 character) Unit(2 characters) DPS (2 characters). The Postcode and DPS must comply with a valid PAF® format. |
 | [InformationTypeID](../../aspose.barcode.complexbarcode/mailmark2dcodetext/informationtypeid/) { get; set; } | Identifies the Royal Mail Mailmark barcode payload for each product type. |
 | [ItemID](../../aspose.barcode.complexbarcode/mailmark2dcodetext/itemid/) { get; set; } | Identifies the unique item within the Supply Chain ID. Every Mailmark barcode is required to carry an ID so it can be uniquely identified for at least 90 days. Max value: 99999999. |
+| [MailClass](../../aspose.barcode.complexbarcode/mailmark2dcodetext/mailclass/) { get; set; } | Identifies the class of the item. |
 | [ReturnToSenderPostCode](../../aspose.barcode.complexbarcode/mailmark2dcodetext/returntosenderpostcode/) { get; set; } | Contains the Return to Sender Post Code but no DPS. The PC(without DPS) must comply with a PAF® format. |
 | [RTSFlag](../../aspose.barcode.complexbarcode/mailmark2dcodetext/rtsflag/) { get; set; } | Flag which indicates what level of Return to Sender service is being requested. |
 | [SupplyChainID](../../aspose.barcode.complexbarcode/mailmark2dcodetext/supplychainid/) { get; set; } | Identifies the unique group of customers involved in the mailing. Max value: 9999999. |

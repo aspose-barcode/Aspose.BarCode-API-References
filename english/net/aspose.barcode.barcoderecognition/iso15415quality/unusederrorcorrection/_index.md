@@ -1,17 +1,17 @@
 ---
 title: Iso15415Quality.UnusedErrorCorrection
 second_title: Aspose.BarCode for .NET API Reference
-description: Iso15415Quality field. Gets the unused error correction grade based on the remaining error correction capacity
+description: Iso15415Quality property. Gets the unused error correction grade based on the remaining error correction capacity
 type: docs
-weight: 110
+weight: 120
 url: /net/aspose.barcode.barcoderecognition/iso15415quality/unusederrorcorrection/
 ---
-## Iso15415Quality.UnusedErrorCorrection field
+## Iso15415Quality.UnusedErrorCorrection property
 
 Gets the unused error correction grade based on the remaining error correction capacity.
 
 ```csharp
-public double UnusedErrorCorrection;
+public double UnusedErrorCorrection { get; }
 ```
 
 ### Property Value

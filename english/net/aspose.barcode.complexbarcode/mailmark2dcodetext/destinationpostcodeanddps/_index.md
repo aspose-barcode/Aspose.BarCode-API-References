@@ -3,7 +3,7 @@ title: Mailmark2DCodetext.DestinationPostCodeAndDPS
 second_title: Aspose.BarCode for .NET API Reference
 description: Mailmark2DCodetext property. Contains the Postcode of the Delivery Address with DPS If inland the Postcode/DP contains the following number of characters. Area 1 or 2 characters District1 or 2 characters Sector1 character Unit2 characters DPS 2 characters. The Postcode and DPS must comply with a valid PAF format
 type: docs
-weight: 60
+weight: 50
 url: /net/aspose.barcode.complexbarcode/mailmark2dcodetext/destinationpostcodeanddps/
 ---
 ## Mailmark2DCodetext.DestinationPostCodeAndDPS property
