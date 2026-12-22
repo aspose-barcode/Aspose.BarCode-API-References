@@ -4,7 +4,7 @@ linktitle: InitFromString
 second_title: Aspose.BarCode for C++ API Reference
 description: 'Aspose::BarCode::ComplexBarcode::Mailmark2DCodetext::InitFromString method. Initializes Mailmark data from constructed codetext in C++.'
 type: docs
-weight: 2700
+weight: 2900
 url: /cpp/aspose.barcode.complexbarcode/mailmark2dcodetext/initfromstring/
 ---
 ## Mailmark2DCodetext::InitFromString method

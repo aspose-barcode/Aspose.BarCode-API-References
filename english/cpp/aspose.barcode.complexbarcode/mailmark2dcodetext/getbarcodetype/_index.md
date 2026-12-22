@@ -4,7 +4,7 @@ linktitle: GetBarcodeType
 second_title: Aspose.BarCode for C++ API Reference
 description: 'Aspose::BarCode::ComplexBarcode::Mailmark2DCodetext::GetBarcodeType method. Gets barcode type in C++.'
 type: docs
-weight: 2800
+weight: 3000
 url: /cpp/aspose.barcode.complexbarcode/mailmark2dcodetext/getbarcodetype/
 ---
 ## Mailmark2DCodetext::GetBarcodeType method

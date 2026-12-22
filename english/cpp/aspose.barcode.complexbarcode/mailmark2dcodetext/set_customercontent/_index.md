@@ -4,7 +4,7 @@ linktitle: set_CustomerContent
 second_title: Aspose.BarCode for C++ API Reference
 description: 'Aspose::BarCode::ComplexBarcode::Mailmark2DCodetext::set_CustomerContent method. Optional space for use by customer in C++.'
 type: docs
-weight: 2000
+weight: 2200
 url: /cpp/aspose.barcode.complexbarcode/mailmark2dcodetext/set_customercontent/
 ---
 ## Mailmark2DCodetext::set_CustomerContent method

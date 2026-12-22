@@ -4,7 +4,7 @@ linktitle: get_SupplychainID
 second_title: Aspose.BarCode for C++ API Reference
 description: 'Aspose::BarCode::ComplexBarcode::MailmarkCodetext::get_SupplychainID method. Maximum values are 99 for Barcode C and 999999 for Barcode L in C++.'
 type: docs
-weight: 700
+weight: 900
 url: /cpp/aspose.barcode.complexbarcode/mailmarkcodetext/get_supplychainid/
 ---
 ## MailmarkCodetext::get_SupplychainID method

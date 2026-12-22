@@ -4,7 +4,7 @@ linktitle: get_ReturnToSenderPostCode
 second_title: Aspose.BarCode for C++ API Reference
 description: 'Aspose::BarCode::ComplexBarcode::Mailmark2DCodetext::get_ReturnToSenderPostCode method. Contains the Return to Sender Post Code but no DPS. The PC(without DPS) must comply with a PAF® format in C++.'
 type: docs
-weight: 1700
+weight: 1900
 url: /cpp/aspose.barcode.complexbarcode/mailmark2dcodetext/get_returntosenderpostcode/
 ---
 ## Mailmark2DCodetext::get_ReturnToSenderPostCode method

@@ -4,7 +4,7 @@ linktitle: get_CustomerContent
 second_title: Aspose.BarCode for C++ API Reference
 description: 'Aspose::BarCode::ComplexBarcode::Mailmark2DCodetext::get_CustomerContent method. Optional space for use by customer in C++.'
 type: docs
-weight: 1900
+weight: 2100
 url: /cpp/aspose.barcode.complexbarcode/mailmark2dcodetext/get_customercontent/
 ---
 ## Mailmark2DCodetext::get_CustomerContent method

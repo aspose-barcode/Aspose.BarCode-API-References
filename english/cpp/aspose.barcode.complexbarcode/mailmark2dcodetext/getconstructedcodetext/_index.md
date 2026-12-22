@@ -4,7 +4,7 @@ linktitle: GetConstructedCodetext
 second_title: Aspose.BarCode for C++ API Reference
 description: 'Aspose::BarCode::ComplexBarcode::Mailmark2DCodetext::GetConstructedCodetext method. Construct codetext from Mailmark data in C++.'
 type: docs
-weight: 2600
+weight: 2800
 url: /cpp/aspose.barcode.complexbarcode/mailmark2dcodetext/getconstructedcodetext/
 ---
 ## Mailmark2DCodetext::GetConstructedCodetext method

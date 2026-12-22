@@ -4,7 +4,7 @@ linktitle: set_SupplyChainID
 second_title: Aspose.BarCode for C++ API Reference
 description: 'Aspose::BarCode::ComplexBarcode::Mailmark2DCodetext::set_SupplyChainID method. Identifies the unique group of customers involved in the mailing. Max value: 9999999 in C++.'
 type: docs
-weight: 1000
+weight: 1200
 url: /cpp/aspose.barcode.complexbarcode/mailmark2dcodetext/set_supplychainid/
 ---
 ## Mailmark2DCodetext::set_SupplyChainID method

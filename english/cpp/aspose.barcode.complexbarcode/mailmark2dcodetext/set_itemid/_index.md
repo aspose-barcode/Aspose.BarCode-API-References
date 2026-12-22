@@ -4,7 +4,7 @@ linktitle: set_ItemID
 second_title: Aspose.BarCode for C++ API Reference
 description: 'Aspose::BarCode::ComplexBarcode::Mailmark2DCodetext::set_ItemID method. Identifies the unique item within the Supply Chain ID. Every Mailmark barcode is required to carry an ID so it can be uniquely identified for at least 90 days. Max value: 99999999 in C++.'
 type: docs
-weight: 1200
+weight: 1400
 url: /cpp/aspose.barcode.complexbarcode/mailmark2dcodetext/set_itemid/
 ---
 ## Mailmark2DCodetext::set_ItemID method

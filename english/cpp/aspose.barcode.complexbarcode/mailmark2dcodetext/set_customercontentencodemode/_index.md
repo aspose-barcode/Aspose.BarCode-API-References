@@ -4,7 +4,7 @@ linktitle: set_CustomerContentEncodeMode
 second_title: Aspose.BarCode for C++ API Reference
 description: 'Aspose::BarCode::ComplexBarcode::Mailmark2DCodetext::set_CustomerContentEncodeMode method. Encode mode of Datamatrix barcode. Default value: EncodeMode.C40 in C++.'
 type: docs
-weight: 2200
+weight: 2400
 url: /cpp/aspose.barcode.complexbarcode/mailmark2dcodetext/set_customercontentencodemode/
 ---
 ## Mailmark2DCodetext::set_CustomerContentEncodeMode method
